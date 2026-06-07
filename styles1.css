@@ -1,0 +1,357 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700;800&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+    color: #ffffff;
+    font-size: 16px;
+}
+
+a{
+    text-decoration: none;
+}
+img{
+    max-width: 100%;
+}
+
+.container{
+    width: 90%;
+    margin: 0 auto;
+}
+header{
+    padding: 50px 0;
+}
+.logo,
+footer .bloc .lo{
+    font-size: 29px;
+    font-weight: 800;
+}
+header nav{
+    float: right;
+    width: 50%;
+}
+.wrapper{
+            background: hsla(32, 100%, 15%, 1);
+
+background: linear-gradient(90deg, hsla(32, 100%, 15%, 1) 0%, hsla(0, 0%, 0%, 1) 100%);
+
+background: -moz-linear-gradient(90deg, hsla(32, 100%, 15%, 1) 0%, hsla(0, 0%, 0%, 1) 100%);
+
+background: -webkit-linear-gradient(90deg, hsla(32, 100%, 15%, 1) 0%, hsla(0, 0%, 0%, 1) 100%);
+
+filter: progid: DXImageTransform.Microsoft.gradient( startColorstr="#4A2800", endColorstr="#000000", GradientType=1 );
+width: 100%;
+
+}
+.spis{
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    z-index: 2;
+    position: relative;
+}
+header nav ul li{
+    display: inline-block;
+}
+header nav ul li a{
+    color: #fff;
+}
+header nav ul li:not(.active):not(.button) a:hover{
+    border-bottom: 5px solid #DC7000;
+}
+
+header nav ul li.button a{
+    background: #FA9021;
+    padding: 9px 17px;
+    border-radius: 5px;
+    transition: all 500ms ease;
+
+}
+header nav ul li.button a:hover{
+    background:#dc3e00 ;
+}
+header nav ul li.active::after{
+    content: '';
+    display: block;
+    width:35px;
+    height: 5px;
+    background-color:#DC7000;
+    border-radius:10px ;
+    position: relative;
+    right: 10px;
+    top: 10px;
+}
+.hero{
+    padding-bottom: 100px;
+    position: relative;
+    z-index: 1;
+}
+.hero--info{
+    width: 530px;
+    padding-top: 70px;
+}
+.hero--info h2{
+    color: #E87D0E;
+    font-size: 20px;
+    font-weight: 600px;
+}
+.hero--info h1{
+    color: #fff;
+    font-size: 50px;
+    font-weight: 600px;
+}
+.hero--info p{
+    font-weight: 500px;
+    line-height: 170%;
+    margin: 30px 0;
+}
+.btn{
+    background: #FA8305;
+    color: #fff;
+    border-radius: 50px;
+    padding: 15px 30px;
+    border: 0;
+    transition: all 500ms ease;
+}
+.btn:hover{
+    cursor: pointer;
+    transform: scale(1.1);
+}
+.hero img{
+    position: absolute;
+    right: 0;
+    top:-150px
+}
+
+
+
+
+.tranding{
+    padding-top: 45px;
+}
+
+.tranding h3{
+    font-weight: 600;
+    font-size: 31px;
+}
+
+.seeall, .seeeall{
+    color:#fff;
+    background: #25211D;
+    border-radius: 5px;
+    padding: 12px 23px;
+    float: right;
+    display: block;
+    transition: all 500ms ease;
+}
+.seeall, .seeeall:hover{
+    transform: scale(1.1)
+}
+
+.games{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding: 40px 10px;
+}
+
+.games span{
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+}
+.games span img{
+    position: relative;
+    top: 5px;
+    margin-right: 7px;
+}
+.bigtext{
+    padding: 50px 0 ;
+    font-size: 35px;
+    font-weight: 600;
+    text-align: center;
+    width: 800;
+}
+.banner{
+    padding: 80px 0 ;
+
+}
+.banner h3{
+    font-size: 30px;
+    font-weight: 600;
+    margin-bottom:30px;
+}
+.banner p{
+    line-height: 170%;
+    width: 550px;
+    margin-bottom: 30px;
+}
+.banner img{
+    width: 100%;
+    margin-bottom: 30px;
+}
+.features{
+    background: url('/img/background.png') no-repeat center center fixed;
+    background-size: cover;
+}
+.features h3,
+.features p{
+    margin-bottom: 20px;
+    text-align: center;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+.features h3{
+    font-size: 30px;
+    padding-top:35px
+}
+.features .info{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.features .info .block{
+    text-align: center;
+    width: 20%;
+    margin:30px 2%;
+    padding: 20px;
+}
+.features .info .block .img{
+    margin-bottom: 25px;
+}
+.projects{
+    padding: 100px;
+}
+.imageone{
+    display: flex;
+    justify-content:center;
+    gap: 40px;
+    margin-bottom:20px;
+}
+.seeeall{
+    width: 60px;
+    text-align: center;
+    margin: auto auto;
+    float: none;
+}
+
+
+
+
+.conteneremeil{
+    padding-bottom: 170px;
+    padding-top: 60px;
+}
+.conteneremeil h3{
+    text-align: left;
+    margin-left: 260px;
+    margin-top: 60px;
+    font-size: 30px;
+}
+.conteneremeil p{
+    text-align: left;
+    margin-left: 260px;
+    margin-bottom: 50px;
+}
+.blockinfo{
+    background:#1C1406;
+    width:1400px;
+    height: 170px;
+    border-radius: 10px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.blockinfo h4{
+    margin-top: 20px;
+    margin-left: 50px;
+    margin-bottom: 20px;
+    font-size: 30px;
+    font-weight: 400;
+}
+.blockinfo p{
+    margin-left:50px;
+    width: 300;
+}
+.forms{
+    margin-right: 40px;
+}
+.forms input{
+    background: #fff;
+    outline: none;
+    border: 0;
+    border-radius: 5px;
+    width: 300px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+    padding: 20px 10px;
+    position: relative;
+    right:-130px;
+    z-index: 1;
+    padding-right:60px;
+}
+.buttt{
+    background: #FA9021;
+    border-radius: 5px;
+    transition: all 500ms ease;
+    cursor:pointer;
+    border: none;
+    padding: 13px 17px;
+    position: relative;
+    z-index: 2;
+    color: #fff;
+    
+
+}
+.buttt:hover{
+    background:#dc3e00}
+
+footer{
+    background: #000;
+    padding: 50px 0;
+}
+footer .bloc{
+    display: flex;
+    justify-content: space-between;
+}
+footer .bloc p{
+    width: 300px;
+    margin: 15px 0;
+}
+footer .bloc h4{
+    font-weight: 500;
+    font-family: 17px;
+}
+.ul{
+    list-style: none;
+}
+.li{
+    margin-top:7px;
+    opacity: 0.8;
+}
+
+hr{
+    margin: 30px 0;
+    border: 0;
+    height: 0.6px;
+    background: #ccc;
+}
+.f{
+    text-align: center;
+    padding: 50px;
+}
+.yt{
+    margin-right: 100px;
+}
+.lo{
+    margin-left:100px;
+}
+.kyo{
+    padding-left:100px;
+}
